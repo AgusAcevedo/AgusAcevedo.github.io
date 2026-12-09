@@ -14,16 +14,16 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@fontsource-variable/onest": "5.3.1"
+    "@fontsource-variable/onest": "5.3.2"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@astrojs/sitemap": "3.7.4",
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "1.65.0",
+    "@astrojs/sitemap": "3.7.7",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
     "@tailwindcss/vite": "4.3.5",
-    "@types/node": "24.19.2",
-    "astro": "7.4.8",
+    "@types/node": "24.19.4",
+    "astro": "7.4.14",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3"
   },
