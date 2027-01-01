@@ -3,3 +3,8 @@ strictDepBuilds: true
 allowBuilds:
   esbuild: true
   sharp: true
+
+# SVGO 4.1.0 still requests the vulnerable selector stack. Recheck on its next release.
+overrides:
+  'svgo@4.1.0>css-select': 7.0.0
+  'svgo@4.1.0>css-what': 8.1.0
